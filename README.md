@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sayed Siddiki 👋
 
-<!--
-**Sayed-Siddiki/Sayed-Siddiki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Search Lead (SEO, GEO & AEO) at [Gigabit](https://gigabit.agency)**
 
-Here are some ideas to get you started:
+I lead search at Gigabit, helping websites get found on Google and other search engines, and cited by AI answer engines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- SEO: technical audits, on-page fixes and content
+- GEO (Generative Engine Optimization): content built to be cited by AI answer engines
+- AEO (Answer Engine Optimization): clear, structured, answer-first content
+- Local SEO and citation building
+
+## Connect
+
+- Website: [gigabit.agency](https://gigabit.agency)
+- LinkedIn: [sayedsiddiki](https://bd.linkedin.com/in/sayedsiddiki)
+- Email: sayed@gigabit.agency
